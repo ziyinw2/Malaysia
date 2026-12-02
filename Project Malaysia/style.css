@@ -1,0 +1,21 @@
+.heading{
+    border-style:solid;
+    border-width:2px;
+    margin:10px;
+}
+
+h1{
+    text-align:center;
+}
+
+.nav{
+    display:flex;
+}
+
+a{
+    text-decoration:none;
+    color:black;
+    justify-content:center;
+    align-items:center;
+    padding:200px;
+}
