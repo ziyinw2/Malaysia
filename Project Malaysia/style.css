@@ -1,14 +1,24 @@
 .heading{
     display:flex;
-    margin:10px;
+    background-color:navy;
 }
 
 .heading div{
     flex:1;
-    margin:10px;
     align-items:center;
     justify-content:center;
     text-align:center;
+    margin-top:15px;
+    margin-bottom:10px;
+}
+
+#h1{
+    margin-top:15px;
+    font-family:serif;
+}
+.heading h1{
+    color:whitesmoke;
+    font-size:50px;
 }
 
 .nav{
@@ -19,11 +29,14 @@ nav div{
     display:flex;
     flex:1;
     height:10px;
+    width:100%;
     font-size:20px;
     justify-content:center;
     align-items:center;
     background-color:red;
-    padding:10px;
+    padding:5px;
+    flex-direction:column;
+    margin-top:10px;
 }
 
 a{
@@ -31,4 +44,28 @@ a{
     color:white;
     justify-content:center;
     align-items:center;
+    font-family:Georgia;
+    font-style:italic;
+}
+
+a:hover{
+    color:black;
+}
+
+.desc{
+    background-color:rgb(255, 250, 243);
+    display:flex;
+}
+
+#1{
+    flex:1;
+    margin:10px;
+}
+
+.home1{
+    flex:1;
+}
+
+.home2{
+    flex:1;
 }
