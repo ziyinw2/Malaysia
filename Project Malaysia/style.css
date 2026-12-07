@@ -60,10 +60,14 @@ a:hover{
 }
 
 #1{
-    flex:2;
+    flex:1;
 }
 
 p{
+    font-size:20px;
+}
+
+ol{
     font-size:20px;
 }
 
@@ -74,21 +78,16 @@ p{
 }
 
 .home1{
-    flex:1;
+    flex:2;
 }
 
 .home1 img{
-    margin:10px;
+    margin-left:10px;
     border-radius:10px;
 }
 
-.home2{
-    flex:1;
-}
-
-.home2 img{
-    margin:10px;
-    border-radius:10px;
+.desc div{
+    padding-right:10px;
 }
 
 .footer{
@@ -98,4 +97,15 @@ p{
 
 .footer div{
     flex:1;
+}
+
+.footer p{
+    color:white;
+    padding:10px;
+}
+
+hr{
+    border:none;
+    height:2px;
+    background-color:black;
 }
