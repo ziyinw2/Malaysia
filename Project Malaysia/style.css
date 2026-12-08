@@ -109,3 +109,24 @@ hr{
     height:2px;
     background-color:black;
 }
+
+.container{
+    display:flex;
+    background-color:white;
+}
+
+.card{
+    display:flex;
+    flex:1;
+    margin:20px;
+    padding:10px;
+    box-shadow:5px 5px black;
+    border-radius:15px;
+    border:black;
+}
+
+.card img{
+    padding:0px;
+    height:360px;
+    width:640px;
+}
